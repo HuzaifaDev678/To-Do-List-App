@@ -32,6 +32,8 @@ This app helps users organize their daily tasks, manage their work, and track th
 ## Project Purpose
 
 This project was created to practice front-end web development and improve my HTML, CSS, and JavaScript skills.
+1. 🌐 Live Website: https://todolitsapp.netlify.app/
+2. 💻 GitHub Repository: https://github.com/HuzaifaDev678/todolistapp
 
 ## Author
 
